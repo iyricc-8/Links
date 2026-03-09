@@ -1,0 +1,259 @@
+/* ============== БАЗОВЫЕ СТИЛИ ============== */
+
+* {
+	margin: 0;
+	padding: 0;
+	width: 100%;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f8f9fa;
+	color: #2c3e50;
+	width: 100%;
+	height: 100%;
+}
+
+/* ============== MARQUEE СТИЛИ ============== */
+marquee {
+	background-color: #2980b9;
+	color: #ffffff;
+	padding: 15px;
+	font-size: 18px;
+	font-weight: 700;
+	width: 100%;
+	height: 50px;
+}
+
+/* ============== ЗАГОЛОВКИ ============== */
+h1 {
+	font-size: 42px;
+	font-weight: 700;
+	color: #1a5490;
+	text-align: center;
+	margin: 30px 0;
+	width: 100%;
+}
+
+h2 {
+	font-size: 32px;
+	font-weight: 700;
+	color: #2980b9;
+	text-align: center;
+	margin: 25px 0;
+	width: 100%;
+}
+
+h3 {
+	font-size: 24px;
+	font-weight: 600;
+	color: #34495e;
+	margin: 20px 0;
+	width: 100%;
+}
+
+h4 {
+	font-size: 20px;
+	font-weight: 600;
+	color: #34495e;
+	margin: 15px 0;
+	width: 100%;
+}
+
+h5 {
+	font-size: 16px;
+	font-weight: 600;
+	color: #34495e;
+	margin: 10px 0;
+	width: 100%;
+}
+
+h6 {
+	font-size: 14px;
+	font-weight: 600;
+	color: #7f8c8d;
+	margin: 8px 0;
+	width: 100%;
+}
+
+/* ============== АБЗАЦЫ И ТЕКСТ ============== */
+p {
+	font-size: 16px;
+	line-height: 1.6;
+	margin: 15px auto;
+	color: #2c3e50;
+	width: 90%;
+	text-align: left;
+}
+
+b {
+	font-weight: 700;
+	color: #1a5490;
+}
+
+i {
+	font-style: italic;
+	color: #7f8c8d;
+}
+
+sup {
+	font-size: 12px;
+	font-weight: 700;
+	color: #e74c3c;
+}
+
+span {
+	color: inherit;
+}
+
+/* ============== ГОРИЗОНТАЛЬНЫЙ РАЗДЕЛИТЕЛЬ ============== */
+hr {
+	border: 0;
+	height: 3px;
+	background-color: #3498db;
+	margin: 20px auto;
+	width: 95%;
+}
+
+/* ============== ССЫЛКИ ============== */
+a {
+	color: #2980b9;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+a:hover {
+	color: #e74c3c;
+	opacity: 0.8;
+}
+
+/* ============== ИЗОБРАЖЕНИЯ ============== */
+img {
+	width: 700px;
+	height: 400px;
+	opacity: 1;
+	display: block;
+}
+
+/* ============== КОНТЕЙНЕР С ИЗОБРАЖЕНИЯМИ ============== */
+.img-container {
+	width: 24%;
+	height: auto;
+	margin: 5px;
+	display: inline-block;
+	text-align: center;
+	background-color: #ffffff;
+	padding: 8px;
+	opacity: 1;
+}
+
+.img-container img {
+	width: 100%;
+	height: 400px;
+	object-fit: cover;
+}
+
+.img-container:hover {
+	opacity: 0.9;
+	background-color: #ecf0f1;
+}
+
+/* ============== ТАБЛИЦЫ ============== */
+table {
+	width: 90%;
+	margin: 30px auto;
+	border-collapse: collapse;
+	background-color: #ffffff;
+}
+
+thead {
+	background-color: #2980b9;
+	color: #ffffff;
+	font-weight: 700;
+}
+
+tbody {
+	background-color: #ffffff;
+}
+
+tr {
+	border-bottom: 1px solid #ecf0f1;
+	height: auto;
+}
+
+tr:hover {
+	background-color: #ecf0f1;
+}
+
+th {
+	padding: 15px;
+	text-align: left;
+	font-size: 16px;
+	font-weight: 700;
+	color: #ffffff;
+	background-color: #2980b9;
+	width: auto;
+}
+
+td {
+	padding: 12px 15px;
+	font-size: 14px;
+	color: #2c3e50;
+	width: auto;
+	height: auto;
+}
+
+/* ============== СПИСКИ ============== */
+ul, ol {
+	width: 85%;
+	margin: 20px auto;
+	padding-left: 40px;
+}
+
+ul {
+	list-style-type: disc;
+}
+
+ol {
+	list-style-type: decimal;
+}
+
+li {
+	margin: 10px 0;
+	font-size: 15px;
+	color: #2c3e50;
+	line-height: 1.6;
+}
+
+/* ============== ВСПОМОГАТЕЛЬНЫЕ КЛАССЫ ============== */
+.title {
+	font-size: 48px;
+	font-weight: 700;
+	color: #1a5490;
+	text-align: center;
+	margin: 40px 0 30px 0;
+	width: 100%;
+}
+
+.center {
+	text-align: center;
+	width: 100%;
+}
+
+.muted {
+	color: #7f8c8d;
+	opacity: 0.8;
+}
+
+.highlight {
+	color: #e74c3c;
+	font-weight: 700;
+}
+
+.desc {
+	font-size: 14px;
+	color: #7f8c8d;
+	width: 90%;
+	margin: 10px auto;
+	text-align: center;
+}
